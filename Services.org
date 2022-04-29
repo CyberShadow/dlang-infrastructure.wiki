@@ -1,0 +1,5 @@
+| Service      | URLs            | Current Admin      | Hardware Reqs      | Backup Importance                  | Uptime Importance | Static? |
+|--------------+-----------------+--------------------+--------------------+------------------------------------+-------------------+---------|
+| Main website | dlang.org       | Jan Knepper        | -                  | Very low - maybe logs / statistics | High              | Mostly  |
+| Forum        | forum.dlang.org | Vladimir Panteleev | 8 GB RAM, NVMe SSD | High                               | Medium            | No      |
+| Wiki         | wiki.dlang.org  | Vladimir Panteleev | -                  | High                               | Low               | No      |
