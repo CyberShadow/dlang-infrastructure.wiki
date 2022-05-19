@@ -2,6 +2,7 @@
 |----------------------+---------------------------+--------------------+------------------------------------+-------------------------------------+-------------------+---------|
 | Main website         | dlang.org                 | Jan Knepper        | -                                  | Very low - maybe logs / statistics  | High              | Mostly  |
 | Blog                 | dlang.org/blog            | Jan Knepper?       | -                                  | High                                | Medium            | Mostly  |
+| Doc Archives         | docarchives.dlang.io      | Sebastian Wilzbach | -                                  | -                                   | Low               | Yes     |
 | Forum                | forum.dlang.org           | Vladimir Panteleev | 8 GB RAM, NVMe SSD                 | High                                | Medium            | No      |
 | Wiki                 | wiki.dlang.org            | Vladimir Panteleev | -                                  | High                                | Low               | No      |
 | Documentation Tester | dtest.dlang.io            | Vladimir Panteleev | Lots of CPU                        | -                                   | Low               | No      |
