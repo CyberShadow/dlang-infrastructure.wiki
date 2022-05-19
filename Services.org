@@ -1,16 +1,16 @@
-| Service              | URLs                      | Current Admin      | Hardware Reqs           | Backup Importance                  | Uptime Importance | Static? |
-|----------------------+---------------------------+--------------------+-------------------------+------------------------------------+-------------------+---------|
-| Main website         | dlang.org                 | Jan Knepper        | -                       | Very low - maybe logs / statistics | High              | Mostly  |
-| Blog                 | dlang.org/blog            | Jan Knepper?       | -                       | High                               | Medium            | Mostly  |
-| Forum                | forum.dlang.org           | Vladimir Panteleev | 8 GB RAM, NVMe SSD      | High                               | Medium            | No      |
-| Wiki                 | wiki.dlang.org            | Vladimir Panteleev | -                       | High                               | Low               | No      |
-| Documentation Tester | dtest.dlang.io            | Vladimir Panteleev | Lots of CPU             | -                                  | Low               | No      |
-| Bugzilla             | issues.dlang.org          | Brad Roberts       | -                       | Very high                          | Medium            | No      |
-| Autotester           | auto-tester.puremagic.com | Brad Roberts       | Many different machines | -                                  | Medium            | No      |
-| Mailing lists        | lists.puremagic.com       | Brad Roberts       | -                       | Medium                             | Medium            | Some    |
-| Downloads            | downloads.dlang.org       | Brad Roberts       | -                       | Very high                          | High              | Yes     |
-| D Bot                | bot.dlang.io              | Vladimir Panteleev | -                       | Low (contributor stats DB)         | Low               | No      |
-| DUB registry         | code.dlang.org            | Sönke Ludwig       | 4-8 GB RAM              | Very high                          | Very high         | No      |
-| Adam's docs site     | dpldocs.info              | Adam D. Ruppe      | 60+ GB HDD, Runs on $20 DO droplet              | Low but rebuilding all docs is slow                                  | Medium            | Yes     |
-| Playground           | run.dlang.io              | Petar Kirov        | 8 RAM, lots of CPU      | -                                  | Medium            | No      |
-| Tour                 | tour.dlang.io             | Petar Kirov        | -                       | -                                  | Medium            | Yes     |
+| Service              | URLs                      | Current Admin      | Hardware Reqs                      | Backup Importance                   | Uptime Importance | Static? |
+|----------------------+---------------------------+--------------------+------------------------------------+-------------------------------------+-------------------+---------|
+| Main website         | dlang.org                 | Jan Knepper        | -                                  | Very low - maybe logs / statistics  | High              | Mostly  |
+| Blog                 | dlang.org/blog            | Jan Knepper?       | -                                  | High                                | Medium            | Mostly  |
+| Forum                | forum.dlang.org           | Vladimir Panteleev | 8 GB RAM, NVMe SSD                 | High                                | Medium            | No      |
+| Wiki                 | wiki.dlang.org            | Vladimir Panteleev | -                                  | High                                | Low               | No      |
+| Documentation Tester | dtest.dlang.io            | Vladimir Panteleev | Lots of CPU                        | -                                   | Low               | No      |
+| Bugzilla             | issues.dlang.org          | Brad Roberts       | -                                  | Very high                           | Medium            | No      |
+| Autotester           | auto-tester.puremagic.com | Brad Roberts       | Many different machines            | -                                   | Medium            | No      |
+| Mailing lists        | lists.puremagic.com       | Brad Roberts       | -                                  | Medium                              | Medium            | Some    |
+| Downloads            | downloads.dlang.org       | Brad Roberts       | -                                  | Very high                           | High              | Yes     |
+| D Bot                | bot.dlang.io              | Vladimir Panteleev | -                                  | Low (contributor stats DB)          | Low               | No      |
+| DUB registry         | code.dlang.org            | Sönke Ludwig       | 4-8 GB RAM                         | Very high                           | Very high         | No      |
+| Adam's docs site     | dpldocs.info              | Adam D. Ruppe      | 60+ GB HDD, Runs on $20 DO droplet | Low but rebuilding all docs is slow | Medium            | Yes     |
+| Playground           | run.dlang.io              | Petar Kirov        | 8 RAM, lots of CPU                 | -                                   | Medium            | No      |
+| Tour                 | tour.dlang.io             | Petar Kirov        | -                                  | -                                   | Medium            | Yes     |
