@@ -54,6 +54,5 @@ flowchart LR
     D3 -- HTTP POST /api/v1 --> N
     N --> DLT
 
-    %% DLT -- spawns docker container --> CE1 & CE2 & CE3 & CE4 & CE5 & CD1
     DD -- spawns container --> CE1 & CE2 & CE3 & CE4 & CE5 & CD1
 ```
